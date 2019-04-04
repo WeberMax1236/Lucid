@@ -7,8 +7,8 @@
   ],
   "version": "4.28.1",
   "hash": "28a0fea7b3dff4a1121b",
-  "time": 15928,
-  "builtAt": 1554337679376,
+  "time": 16495,
+  "builtAt": 1554405310278,
   "publicPath": "",
   "outputPath": "/Users/neyser/Desktop/Lucid/build",
   "assetsByChunkName": {
@@ -1279,9 +1279,9 @@
           "chunks": [
             0
           ],
-          "issuer": "/Users/neyser/Desktop/Lucid/node_modules/css-loader/index.js!/Users/neyser/Desktop/Lucid/public/stateContainer.css",
-          "issuerId": 52,
-          "issuerName": "./node_modules/css-loader!./public/stateContainer.css",
+          "issuer": "/Users/neyser/Desktop/Lucid/node_modules/css-loader/index.js!/Users/neyser/Desktop/Lucid/public/app.css",
+          "issuerId": 48,
+          "issuerName": "./node_modules/css-loader!./public/app.css",
           "issuerPath": [
             {
               "id": null,
@@ -1289,19 +1289,14 @@
               "name": "./src/devtools.js"
             },
             {
-              "id": null,
-              "identifier": "/Users/neyser/Desktop/Lucid/node_modules/babel-loader/lib/index.js??ref--4-0!/Users/neyser/Desktop/Lucid/src/containers/StateContainer.jsx",
-              "name": "./src/containers/StateContainer.jsx"
+              "id": 47,
+              "identifier": "/Users/neyser/Desktop/Lucid/node_modules/style-loader/index.js!/Users/neyser/Desktop/Lucid/node_modules/css-loader/index.js!/Users/neyser/Desktop/Lucid/public/app.css",
+              "name": "./public/app.css"
             },
             {
-              "id": 51,
-              "identifier": "/Users/neyser/Desktop/Lucid/node_modules/style-loader/index.js!/Users/neyser/Desktop/Lucid/node_modules/css-loader/index.js!/Users/neyser/Desktop/Lucid/public/stateContainer.css",
-              "name": "./public/stateContainer.css"
-            },
-            {
-              "id": 52,
-              "identifier": "/Users/neyser/Desktop/Lucid/node_modules/css-loader/index.js!/Users/neyser/Desktop/Lucid/public/stateContainer.css",
-              "name": "./node_modules/css-loader!./public/stateContainer.css"
+              "id": 48,
+              "identifier": "/Users/neyser/Desktop/Lucid/node_modules/css-loader/index.js!/Users/neyser/Desktop/Lucid/public/app.css",
+              "name": "./node_modules/css-loader!./public/app.css"
             }
           ],
           "failed": false,
@@ -2578,9 +2573,9 @@
           "chunks": [
             0
           ],
-          "issuer": "/Users/neyser/Desktop/Lucid/node_modules/uuid/v4.js",
-          "issuerId": 56,
-          "issuerName": "./node_modules/uuid/v4.js",
+          "issuer": "/Users/neyser/Desktop/Lucid/node_modules/uuid/v1.js",
+          "issuerId": 55,
+          "issuerName": "./node_modules/uuid/v1.js",
           "issuerPath": [
             {
               "id": null,
@@ -2603,9 +2598,9 @@
               "name": "./node_modules/uuid/index.js"
             },
             {
-              "id": 56,
-              "identifier": "/Users/neyser/Desktop/Lucid/node_modules/uuid/v4.js",
-              "name": "./node_modules/uuid/v4.js"
+              "id": 55,
+              "identifier": "/Users/neyser/Desktop/Lucid/node_modules/uuid/v1.js",
+              "name": "./node_modules/uuid/v1.js"
             }
           ],
           "failed": false,
@@ -2654,9 +2649,9 @@
           "chunks": [
             0
           ],
-          "issuer": "/Users/neyser/Desktop/Lucid/node_modules/uuid/v4.js",
-          "issuerId": 56,
-          "issuerName": "./node_modules/uuid/v4.js",
+          "issuer": "/Users/neyser/Desktop/Lucid/node_modules/uuid/v1.js",
+          "issuerId": 55,
+          "issuerName": "./node_modules/uuid/v1.js",
           "issuerPath": [
             {
               "id": null,
@@ -2679,9 +2674,9 @@
               "name": "./node_modules/uuid/index.js"
             },
             {
-              "id": 56,
-              "identifier": "/Users/neyser/Desktop/Lucid/node_modules/uuid/v4.js",
-              "name": "./node_modules/uuid/v4.js"
+              "id": 55,
+              "identifier": "/Users/neyser/Desktop/Lucid/node_modules/uuid/v1.js",
+              "name": "./node_modules/uuid/v1.js"
             }
           ],
           "failed": false,
@@ -17423,9 +17418,9 @@
               "optional": false,
               "prefetched": false,
               "chunks": [],
-              "issuer": "/Users/neyser/Desktop/Lucid/node_modules/graphql/validation/validate.mjs",
-              "issuerId": 145,
-              "issuerName": "./node_modules/graphql/validation/validate.mjs",
+              "issuer": "/Users/neyser/Desktop/Lucid/node_modules/graphql/language/index.mjs",
+              "issuerId": 90,
+              "issuerName": "./node_modules/graphql/language/index.mjs",
               "issuerPath": [
                 {
                   "id": null,
@@ -17438,14 +17433,9 @@
                   "name": "./node_modules/graphql/index.mjs"
                 },
                 {
-                  "id": 82,
-                  "identifier": "/Users/neyser/Desktop/Lucid/node_modules/graphql/graphql.mjs",
-                  "name": "./node_modules/graphql/graphql.mjs"
-                },
-                {
-                  "id": 145,
-                  "identifier": "/Users/neyser/Desktop/Lucid/node_modules/graphql/validation/validate.mjs",
-                  "name": "./node_modules/graphql/validation/validate.mjs"
+                  "id": 90,
+                  "identifier": "/Users/neyser/Desktop/Lucid/node_modules/graphql/language/index.mjs",
+                  "name": "./node_modules/graphql/language/index.mjs"
                 }
               ],
               "failed": false,
@@ -22260,9 +22250,9 @@
               "optional": false,
               "prefetched": false,
               "chunks": [],
-              "issuer": "/Users/neyser/Desktop/Lucid/node_modules/graphql/utilities/buildASTSchema.mjs",
-              "issuerId": 99,
-              "issuerName": "./node_modules/graphql/utilities/buildASTSchema.mjs",
+              "issuer": "/Users/neyser/Desktop/Lucid/node_modules/graphql/language/lexer.mjs",
+              "issuerId": null,
+              "issuerName": "./node_modules/graphql/language/lexer.mjs",
               "issuerPath": [
                 {
                   "id": null,
@@ -22275,14 +22265,14 @@
                   "name": "./node_modules/graphql/index.mjs"
                 },
                 {
-                  "id": 107,
-                  "identifier": "/Users/neyser/Desktop/Lucid/node_modules/graphql/utilities/index.mjs",
-                  "name": "./node_modules/graphql/utilities/index.mjs"
+                  "id": 90,
+                  "identifier": "/Users/neyser/Desktop/Lucid/node_modules/graphql/language/index.mjs",
+                  "name": "./node_modules/graphql/language/index.mjs"
                 },
                 {
-                  "id": 99,
-                  "identifier": "/Users/neyser/Desktop/Lucid/node_modules/graphql/utilities/buildASTSchema.mjs",
-                  "name": "./node_modules/graphql/utilities/buildASTSchema.mjs"
+                  "id": null,
+                  "identifier": "/Users/neyser/Desktop/Lucid/node_modules/graphql/language/lexer.mjs",
+                  "name": "./node_modules/graphql/language/lexer.mjs"
                 }
               ],
               "failed": false,
@@ -24210,9 +24200,9 @@
       "chunks": [
         0
       ],
-      "issuer": "/Users/neyser/Desktop/Lucid/node_modules/css-loader/index.js!/Users/neyser/Desktop/Lucid/public/stateContainer.css",
-      "issuerId": 52,
-      "issuerName": "./node_modules/css-loader!./public/stateContainer.css",
+      "issuer": "/Users/neyser/Desktop/Lucid/node_modules/css-loader/index.js!/Users/neyser/Desktop/Lucid/public/app.css",
+      "issuerId": 48,
+      "issuerName": "./node_modules/css-loader!./public/app.css",
       "issuerPath": [
         {
           "id": null,
@@ -24220,19 +24210,14 @@
           "name": "./src/devtools.js"
         },
         {
-          "id": null,
-          "identifier": "/Users/neyser/Desktop/Lucid/node_modules/babel-loader/lib/index.js??ref--4-0!/Users/neyser/Desktop/Lucid/src/containers/StateContainer.jsx",
-          "name": "./src/containers/StateContainer.jsx"
+          "id": 47,
+          "identifier": "/Users/neyser/Desktop/Lucid/node_modules/style-loader/index.js!/Users/neyser/Desktop/Lucid/node_modules/css-loader/index.js!/Users/neyser/Desktop/Lucid/public/app.css",
+          "name": "./public/app.css"
         },
         {
-          "id": 51,
-          "identifier": "/Users/neyser/Desktop/Lucid/node_modules/style-loader/index.js!/Users/neyser/Desktop/Lucid/node_modules/css-loader/index.js!/Users/neyser/Desktop/Lucid/public/stateContainer.css",
-          "name": "./public/stateContainer.css"
-        },
-        {
-          "id": 52,
-          "identifier": "/Users/neyser/Desktop/Lucid/node_modules/css-loader/index.js!/Users/neyser/Desktop/Lucid/public/stateContainer.css",
-          "name": "./node_modules/css-loader!./public/stateContainer.css"
+          "id": 48,
+          "identifier": "/Users/neyser/Desktop/Lucid/node_modules/css-loader/index.js!/Users/neyser/Desktop/Lucid/public/app.css",
+          "name": "./node_modules/css-loader!./public/app.css"
         }
       ],
       "failed": false,
@@ -25509,9 +25494,9 @@
       "chunks": [
         0
       ],
-      "issuer": "/Users/neyser/Desktop/Lucid/node_modules/uuid/v4.js",
-      "issuerId": 56,
-      "issuerName": "./node_modules/uuid/v4.js",
+      "issuer": "/Users/neyser/Desktop/Lucid/node_modules/uuid/v1.js",
+      "issuerId": 55,
+      "issuerName": "./node_modules/uuid/v1.js",
       "issuerPath": [
         {
           "id": null,
@@ -25534,9 +25519,9 @@
           "name": "./node_modules/uuid/index.js"
         },
         {
-          "id": 56,
-          "identifier": "/Users/neyser/Desktop/Lucid/node_modules/uuid/v4.js",
-          "name": "./node_modules/uuid/v4.js"
+          "id": 55,
+          "identifier": "/Users/neyser/Desktop/Lucid/node_modules/uuid/v1.js",
+          "name": "./node_modules/uuid/v1.js"
         }
       ],
       "failed": false,
@@ -25585,9 +25570,9 @@
       "chunks": [
         0
       ],
-      "issuer": "/Users/neyser/Desktop/Lucid/node_modules/uuid/v4.js",
-      "issuerId": 56,
-      "issuerName": "./node_modules/uuid/v4.js",
+      "issuer": "/Users/neyser/Desktop/Lucid/node_modules/uuid/v1.js",
+      "issuerId": 55,
+      "issuerName": "./node_modules/uuid/v1.js",
       "issuerPath": [
         {
           "id": null,
@@ -25610,9 +25595,9 @@
           "name": "./node_modules/uuid/index.js"
         },
         {
-          "id": 56,
-          "identifier": "/Users/neyser/Desktop/Lucid/node_modules/uuid/v4.js",
-          "name": "./node_modules/uuid/v4.js"
+          "id": 55,
+          "identifier": "/Users/neyser/Desktop/Lucid/node_modules/uuid/v1.js",
+          "name": "./node_modules/uuid/v1.js"
         }
       ],
       "failed": false,
@@ -40685,9 +40670,9 @@
           "optional": false,
           "prefetched": false,
           "chunks": [],
-          "issuer": "/Users/neyser/Desktop/Lucid/node_modules/graphql/validation/validate.mjs",
-          "issuerId": 145,
-          "issuerName": "./node_modules/graphql/validation/validate.mjs",
+          "issuer": "/Users/neyser/Desktop/Lucid/node_modules/graphql/language/index.mjs",
+          "issuerId": 90,
+          "issuerName": "./node_modules/graphql/language/index.mjs",
           "issuerPath": [
             {
               "id": null,
@@ -40700,14 +40685,9 @@
               "name": "./node_modules/graphql/index.mjs"
             },
             {
-              "id": 82,
-              "identifier": "/Users/neyser/Desktop/Lucid/node_modules/graphql/graphql.mjs",
-              "name": "./node_modules/graphql/graphql.mjs"
-            },
-            {
-              "id": 145,
-              "identifier": "/Users/neyser/Desktop/Lucid/node_modules/graphql/validation/validate.mjs",
-              "name": "./node_modules/graphql/validation/validate.mjs"
+              "id": 90,
+              "identifier": "/Users/neyser/Desktop/Lucid/node_modules/graphql/language/index.mjs",
+              "name": "./node_modules/graphql/language/index.mjs"
             }
           ],
           "failed": false,
@@ -45522,9 +45502,9 @@
           "optional": false,
           "prefetched": false,
           "chunks": [],
-          "issuer": "/Users/neyser/Desktop/Lucid/node_modules/graphql/utilities/buildASTSchema.mjs",
-          "issuerId": 99,
-          "issuerName": "./node_modules/graphql/utilities/buildASTSchema.mjs",
+          "issuer": "/Users/neyser/Desktop/Lucid/node_modules/graphql/language/lexer.mjs",
+          "issuerId": null,
+          "issuerName": "./node_modules/graphql/language/lexer.mjs",
           "issuerPath": [
             {
               "id": null,
@@ -45537,14 +45517,14 @@
               "name": "./node_modules/graphql/index.mjs"
             },
             {
-              "id": 107,
-              "identifier": "/Users/neyser/Desktop/Lucid/node_modules/graphql/utilities/index.mjs",
-              "name": "./node_modules/graphql/utilities/index.mjs"
+              "id": 90,
+              "identifier": "/Users/neyser/Desktop/Lucid/node_modules/graphql/language/index.mjs",
+              "name": "./node_modules/graphql/language/index.mjs"
             },
             {
-              "id": 99,
-              "identifier": "/Users/neyser/Desktop/Lucid/node_modules/graphql/utilities/buildASTSchema.mjs",
-              "name": "./node_modules/graphql/utilities/buildASTSchema.mjs"
+              "id": null,
+              "identifier": "/Users/neyser/Desktop/Lucid/node_modules/graphql/language/lexer.mjs",
+              "name": "./node_modules/graphql/language/lexer.mjs"
             }
           ],
           "failed": false,
@@ -47468,9 +47448,9 @@
       "optional": false,
       "prefetched": false,
       "chunks": [],
-      "issuer": "/Users/neyser/Desktop/Lucid/node_modules/graphql/validation/rules/FieldsOnCorrectType.mjs",
-      "issuerId": 118,
-      "issuerName": "./node_modules/graphql/validation/rules/FieldsOnCorrectType.mjs",
+      "issuer": "/Users/neyser/Desktop/Lucid/node_modules/graphql/validation/rules/KnownArgumentNames.mjs",
+      "issuerId": 120,
+      "issuerName": "./node_modules/graphql/validation/rules/KnownArgumentNames.mjs",
       "issuerPath": [
         {
           "id": null,
@@ -47488,9 +47468,9 @@
           "name": "./node_modules/graphql/validation/index.mjs"
         },
         {
-          "id": 118,
-          "identifier": "/Users/neyser/Desktop/Lucid/node_modules/graphql/validation/rules/FieldsOnCorrectType.mjs",
-          "name": "./node_modules/graphql/validation/rules/FieldsOnCorrectType.mjs"
+          "id": 120,
+          "identifier": "/Users/neyser/Desktop/Lucid/node_modules/graphql/validation/rules/KnownArgumentNames.mjs",
+          "name": "./node_modules/graphql/validation/rules/KnownArgumentNames.mjs"
         }
       ],
       "failed": false,
